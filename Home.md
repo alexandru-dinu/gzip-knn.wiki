@@ -1,4 +1,2 @@
-# gzip knn
-
-## Datasets
+# Datasets
 - https://huggingface.co/datasets/ccdv/patent-classification
